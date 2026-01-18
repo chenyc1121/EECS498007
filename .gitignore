@@ -1,0 +1,45 @@
+# --- 数据集相关 (Datasets) ---
+# 忽略 A1 中的 CIFAR-10 数据
+cifar-10-batches-py/
+# 忽略常见的压缩包格式
+*.zip
+*.tar.gz
+*.gz
+*.tar
+
+# --- Python 相关 (Python Caches) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+bin/
+lib/
+develop-eggs/
+dist/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Jupyter Notebook 相关 ---
+.ipynb_checkpoints/
+.virtual_documents/
+
+# --- 操作系统相关 (OS generated files) ---
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# --- 作业中可能产生的中间结果或模型权重 ---
+*.pth
+*.pt
+*.checkpoint
